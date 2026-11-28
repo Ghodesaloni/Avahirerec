@@ -45,7 +45,7 @@ async function runTests() {
   const app = express();
   app.use(express.json({ limit: "25mb" }));
   app.use(express.urlencoded({ extended: true, limit: "25mb" }));
-  const apiRouter = require("../server/routes");
+  const apiRouter = require("../backend/routes");
   app.use("/api", apiRouter);
 
   const server = app.listen(TEST_PORT);
@@ -374,7 +374,7 @@ async function runTests() {
   console.log("\n7. Testing Notifications Isolation & IDOR Protection...");
 
   // Send notification for Account A
-  const notifService = require("../server/services/notificationService");
+  const notifService = require("../backend/services/notificationService");
   await notifService.notifyJobCreated({
     userId: userA.id,
     userEmail: userA.email,

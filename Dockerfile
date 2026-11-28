@@ -28,4 +28,4 @@ ENV NODE_ENV=production
 EXPOSE 3000
 
 # Start unified Node.js + Express server
-CMD ["node", "server/server.js"]
+CMD ["node", "backend/server.js"]

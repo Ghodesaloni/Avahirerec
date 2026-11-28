@@ -1,0 +1,9 @@
+Metadata-Version: 2.4
+Name: agent-starter-python
+Version: 1.0.0
+Summary: Simple voice AI assistant built with LiveKit Agents for Python
+Requires-Python: <3.15,>=3.10
+License-File: LICENSE
+Requires-Dist: livekit-agents[bey,google]~=1.8
+Requires-Dist: python-dotenv
+Dynamic: license-file

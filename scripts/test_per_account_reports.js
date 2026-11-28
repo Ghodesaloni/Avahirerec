@@ -4,8 +4,8 @@
 const assert = require("assert");
 const fs = require("fs");
 const path = require("path");
-const excelReportService = require("../server/services/excelReportService");
-const candidatesDb = require("../server/db/candidatesDb");
+const excelReportService = require("../backend/services/excelReportService");
+const candidatesDb = require("../backend/db/candidatesDb");
 
 async function runTests() {
   console.log("===============================================================================");

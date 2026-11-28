@@ -1,2 +1,2 @@
-const app = require("./server");
-module.exports = app;
+// Backward compatibility bridge: delegates directly to backend/index.js
+module.exports = require("../backend/index");

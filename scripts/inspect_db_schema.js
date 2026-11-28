@@ -1,4 +1,4 @@
-const { getPool } = require("../server/db/postgres");
+const { getPool } = require("../backend/db/postgres");
 
 async function check() {
   const p = getPool();

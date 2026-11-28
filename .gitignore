@@ -7,15 +7,34 @@ yarn-error.log*
 pnpm-debug.log*
 lerna-debug.log*
 
-node_modules
-dist
-dist-ssr
+# Node & Package Managers
+node_modules/
+.pnpm-store/
+
+# Next.js & Frontend Build Outputs
+.next/
+dist/
+dist-ssr/
+build/
+out/
 *.local
+
+# Python artifacts & Virtual Envs
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.uv/
 
 # Environment and local credentials
 .env
 .env.local
 .env.*.local
+backend/data/*.json
+backend/data/**/*.json
+backend/data/s3_storage_mirror/
 server/data/aws_server_config.json
 server/data/*.json
 server/data/**/*.json
@@ -31,4 +50,3 @@ server/data/s3_storage_mirror/
 *.njsproj
 *.sln
 *.sw?
-

@@ -1,5 +1,5 @@
-const automatedEmailService = require("../server/services/automatedEmailService");
-const emailCenterDb = require("../server/db/emailCenterDb");
+const automatedEmailService = require("../backend/services/automatedEmailService");
+const emailCenterDb = require("../backend/db/emailCenterDb");
 
 async function runTests() {
   console.log("=================================================");

@@ -80,12 +80,14 @@
     "zod": "3.24.4"
   },
   "scripts": {
-    "dev": "cross-env PORT=3000 HOST=0.0.0.0 WDS_SOCKET_PORT= DANGEROUSLY_DISABLE_HOST_CHECK=true DISABLE_ESLINT_PLUGIN=true craco start",
-    "start": "node server/server.js",
-    "server": "node server/server.js",
-    "build": "cross-env FAST_REFRESH=false BUILD_PATH=dist DISABLE_ESLINT_PLUGIN=true craco build",
-    "lint": "eslint src/ --max-warnings=0",
-    "test": "craco test"
+    "dev": "npm --prefix frontend run dev",
+    "start": "node backend/server.js",
+    "server": "node backend/server.js",
+    "backend": "node backend/server.js",
+    "frontend": "npm --prefix frontend run dev",
+    "build": "npm --prefix frontend run build",
+    "lint": "npm --prefix frontend run lint",
+    "test": "npm --prefix frontend test"
   },
   "browserslist": {
     "production": [

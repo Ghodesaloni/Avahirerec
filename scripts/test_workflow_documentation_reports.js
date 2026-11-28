@@ -3,10 +3,10 @@ const fs = require("fs");
 const assert = require("assert");
 
 // Load backend services directly
-const candidatesDb = require("../server/db/candidatesDb");
-const recordingStorageService = require("../server/services/recordingStorageService");
-const transcriptDocService = require("../server/services/transcriptDocService");
-const excelReportService = require("../server/services/excelReportService");
+const candidatesDb = require("../backend/db/candidatesDb");
+const recordingStorageService = require("../backend/services/recordingStorageService");
+const transcriptDocService = require("../backend/services/transcriptDocService");
+const excelReportService = require("../backend/services/excelReportService");
 
 async function runTests() {
   console.log("===============================================================================");

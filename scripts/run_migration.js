@@ -1,4 +1,4 @@
-const { initTables, getPool } = require("../server/db/postgres");
+const { initTables, getPool } = require("../backend/db/postgres");
 
 async function run() {
   console.log("Running Account-Wise Isolation database migration...");

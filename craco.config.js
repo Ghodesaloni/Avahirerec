@@ -13,7 +13,7 @@ if (
 module.exports = {
   webpack: {
     alias: {
-      "@": path.resolve(__dirname, "src"),
+      "@": path.resolve(__dirname, "frontend/src"),
     },
     configure: (webpackConfig) => {
       const definePlugin = webpackConfig.plugins.find(
@@ -54,7 +54,7 @@ module.exports = {
         res.setHeader("X-Server-Environment", "AWS-Development");
         next();
       });
-      const { getConnectionStatus } = require("./server/db/postgres");
+      const { getConnectionStatus } = require("./backend/db/postgres");
       devServer.app.get(["/health", "/api/health"], (req, res) => {
         const dbStatus = getConnectionStatus();
         res.status(200).json({
@@ -76,13 +76,13 @@ module.exports = {
         res.status(200).json(getConnectionStatus());
       });
       devServer.app.use("/api", (req, res, next) => {
-        const serverDir = path.resolve(__dirname, "server");
+        const backendDir = path.resolve(__dirname, "backend");
         Object.keys(require.cache).forEach((key) => {
-          if (key.startsWith(serverDir)) {
+          if (key.startsWith(backendDir)) {
             delete require.cache[key];
           }
         });
-        const currentApiRouter = require("./server/routes");
+        const currentApiRouter = require("./backend/routes");
         currentApiRouter(req, res, next);
       });
 
