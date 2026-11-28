@@ -1,6 +1,5 @@
 
 # AvaHire - AI-Powered Recruitment & Interview Platform
-
 ---
 
 ## About The Project
@@ -184,7 +183,7 @@ The objective of AvaHire is to transform traditional recruitment into a smarter 
  1. landing page
  <p align="center">
   <img
-    src="C:\Users\Asus\OneDrive\Desktop\MAJOR PROJECT\New folder\snehalharde\frontend\public\images\Screenshot 2026-08-13 101409.png"
+    src="frontend\public\images\Screenshot 2026-08-13 101409.png"
     alt="AvaHire landing page"
     width="100%"
   />
@@ -193,7 +192,7 @@ The objective of AvaHire is to transform traditional recruitment into a smarter 
 2. AI Real-time Interview 
 <p align="center">
   <img
-    src="C:\Users\Asus\OneDrive\Desktop\MAJOR PROJECT\New folder\snehalharde\frontend\public\images\Screenshot 2026-10-05 121016.png"
+    src="frontend\public\images\Screenshot 2026-10-05 121016.png"
     alt="AvaHire AI Real-time Interview"
     width="100%"
   />
