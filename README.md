@@ -187,6 +187,26 @@ The following diagram illustrates the complete workflow of the AvaHire platform,
 The objective of AvaHire is to transform traditional recruitment into a smarter and more efficient process by integrating Artificial Intelligence, automated resume screening, real-time AI interviews, and recruitment management into a single platform.
 
 ---
+## Output
+ 
+ 1. landing page
+ <p align="center">
+  <img
+    src="C:\Users\Asus\OneDrive\Desktop\MAJOR PROJECT\New folder\snehalharde\frontend\public\images\Screenshot 2026-08-13 101409.png"
+    alt="AvaHire landing page"
+    width="100%"
+  />
+</p>
+
+2. AI Real-time Interview 
+<p align="center">
+  <img
+    src="C:\Users\Asus\OneDrive\Desktop\MAJOR PROJECT\New folder\snehalharde\frontend\public\images\Screenshot 2026-10-05 121016.png"
+    alt="AvaHire AI Real-time Interview"
+    width="100%"
+  />
+</p>
+
 
 ## Authors
 
