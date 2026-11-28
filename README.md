@@ -1,14 +1,6 @@
 
 # AvaHire - AI-Powered Recruitment & Interview Platform
 
-<p align="center">
-  <h2 align="center">AvaHire</h2>
-  <p align="center">
-    An AI-powered recruitment platform that simplifies hiring
-    through intelligent resume screening and automated interviews.
-  </p>
-</p>
-
 ---
 
 ## About The Project
